@@ -1,0 +1,58 @@
+body {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 5% auto;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+form {
+    margin: 2% auto;
+    display: flex;
+    align-items: center;
+}
+form input[type="color"] {
+    width: 50px;
+    height: 30px;
+    margin: 0 4% 0 0;
+}
+.color-scheme {
+    font-size: 24px;
+    width: 200px;
+    margin-right: 4%;
+}
+form button {
+    border-radius: 10px;
+    background-color: rgb(186, 184, 184);
+    border: none;
+    font-size: 16px;
+    width: 160px;
+    height: 30px;
+    padding: 1% 2%;
+    color: white;
+}
+.container {
+    height: 800px;
+    display: flex;
+    flex-direction: row;
+}
+.wholeDivStyle {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 100px;
+    max-width: 120px;
+    text-align: center;
+}
+.newDivStyle {
+    height: 100%;
+    width: 100%;
+}
